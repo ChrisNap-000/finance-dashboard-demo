@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "loan_name": "Car Loan",
+    "loan_type": "loan",
+    "is_mortgage": false,
+    "balance": 25000.00,
+    "interest_rate": 5.49,
+    "term_months": 60,
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "loan_name": "Student Loan",
+    "loan_type": "loan",
+    "is_mortgage": false,
+    "balance": 35000.00,
+    "interest_rate": 4.25,
+    "term_months": 120,
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "loan_name": "Primary Residence",
+    "loan_type": "mortgage",
+    "is_mortgage": true,
+    "balance": 320000.00,
+    "interest_rate": 6.75,
+    "term_months": 360,
+    "is_active": true
+  }
+]

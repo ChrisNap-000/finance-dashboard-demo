@@ -1,0 +1,22 @@
+[
+  {
+    "schedule_id": 1,
+    "account_id": 7,
+    "amount": 450,
+    "frequency": "payroll",
+    "payroll_vendor": "ACME",
+    "anchor_date": "2024-12-31",
+    "effective_date": "2024-12-31",
+    "notes": "401k incl. employer match"
+  },
+  {
+    "schedule_id": 2,
+    "account_id": 7,
+    "amount": 500,
+    "frequency": "payroll",
+    "payroll_vendor": "ACME",
+    "anchor_date": "2025-07-01",
+    "effective_date": "2025-07-01",
+    "notes": "Raised after mid-year review"
+  }
+]

@@ -1,0 +1,622 @@
+[
+  {
+    "investment_transaction_id": 1,
+    "account_id": 5,
+    "transaction_date": "2025-01-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 2,
+    "account_id": 6,
+    "transaction_date": "2025-01-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 3,
+    "account_id": 6,
+    "transaction_date": "2025-01-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 4,
+    "account_id": 5,
+    "transaction_date": "2025-02-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 5,
+    "account_id": 6,
+    "transaction_date": "2025-02-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 6,
+    "account_id": 6,
+    "transaction_date": "2025-02-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 7,
+    "account_id": 5,
+    "transaction_date": "2025-03-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 8,
+    "account_id": 6,
+    "transaction_date": "2025-03-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 9,
+    "account_id": 5,
+    "transaction_date": "2025-03-25",
+    "amount": 62.4,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 11,
+    "account_id": 5,
+    "transaction_date": "2025-03-25",
+    "amount": -62.4,
+    "flow_class": "buy",
+    "name": "Reinvestment",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 10,
+    "account_id": 6,
+    "transaction_date": "2025-03-27",
+    "amount": 41.15,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VXUS",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 12,
+    "account_id": 6,
+    "transaction_date": "2025-03-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 13,
+    "account_id": 5,
+    "transaction_date": "2025-04-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 14,
+    "account_id": 6,
+    "transaction_date": "2025-04-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 15,
+    "account_id": 6,
+    "transaction_date": "2025-04-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 16,
+    "account_id": 5,
+    "transaction_date": "2025-05-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 17,
+    "account_id": 6,
+    "transaction_date": "2025-05-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 18,
+    "account_id": 6,
+    "transaction_date": "2025-05-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 19,
+    "account_id": 5,
+    "transaction_date": "2025-06-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 20,
+    "account_id": 6,
+    "transaction_date": "2025-06-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 21,
+    "account_id": 5,
+    "transaction_date": "2025-06-25",
+    "amount": 62.4,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 23,
+    "account_id": 5,
+    "transaction_date": "2025-06-25",
+    "amount": -62.4,
+    "flow_class": "buy",
+    "name": "Reinvestment",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 22,
+    "account_id": 6,
+    "transaction_date": "2025-06-27",
+    "amount": 41.15,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VXUS",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 24,
+    "account_id": 6,
+    "transaction_date": "2025-06-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 62,
+    "account_id": 6,
+    "transaction_date": "2025-06-30",
+    "amount": -4.5,
+    "flow_class": "fee",
+    "name": "Account fee",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 25,
+    "account_id": 5,
+    "transaction_date": "2025-07-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 26,
+    "account_id": 6,
+    "transaction_date": "2025-07-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 27,
+    "account_id": 6,
+    "transaction_date": "2025-07-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 28,
+    "account_id": 5,
+    "transaction_date": "2025-08-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 29,
+    "account_id": 6,
+    "transaction_date": "2025-08-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 30,
+    "account_id": 6,
+    "transaction_date": "2025-08-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 31,
+    "account_id": 5,
+    "transaction_date": "2025-09-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 32,
+    "account_id": 6,
+    "transaction_date": "2025-09-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 33,
+    "account_id": 5,
+    "transaction_date": "2025-09-25",
+    "amount": 62.4,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 35,
+    "account_id": 5,
+    "transaction_date": "2025-09-25",
+    "amount": -62.4,
+    "flow_class": "buy",
+    "name": "Reinvestment",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 34,
+    "account_id": 6,
+    "transaction_date": "2025-09-27",
+    "amount": 41.15,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VXUS",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 36,
+    "account_id": 6,
+    "transaction_date": "2025-09-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 37,
+    "account_id": 5,
+    "transaction_date": "2025-10-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 38,
+    "account_id": 6,
+    "transaction_date": "2025-10-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 39,
+    "account_id": 6,
+    "transaction_date": "2025-10-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 40,
+    "account_id": 5,
+    "transaction_date": "2025-11-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 61,
+    "account_id": 5,
+    "transaction_date": "2025-11-12",
+    "amount": -2000,
+    "flow_class": "withdrawal",
+    "name": "Withdrawal",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 41,
+    "account_id": 6,
+    "transaction_date": "2025-11-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 42,
+    "account_id": 6,
+    "transaction_date": "2025-11-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 43,
+    "account_id": 5,
+    "transaction_date": "2025-12-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 44,
+    "account_id": 6,
+    "transaction_date": "2025-12-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 45,
+    "account_id": 5,
+    "transaction_date": "2025-12-25",
+    "amount": 62.4,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 47,
+    "account_id": 5,
+    "transaction_date": "2025-12-25",
+    "amount": -62.4,
+    "flow_class": "buy",
+    "name": "Reinvestment",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 46,
+    "account_id": 6,
+    "transaction_date": "2025-12-27",
+    "amount": 41.15,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VXUS",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 48,
+    "account_id": 6,
+    "transaction_date": "2025-12-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 49,
+    "account_id": 5,
+    "transaction_date": "2026-01-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 50,
+    "account_id": 6,
+    "transaction_date": "2026-01-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 51,
+    "account_id": 6,
+    "transaction_date": "2026-01-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 52,
+    "account_id": 5,
+    "transaction_date": "2026-02-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 53,
+    "account_id": 6,
+    "transaction_date": "2026-02-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 54,
+    "account_id": 6,
+    "transaction_date": "2026-02-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 55,
+    "account_id": 5,
+    "transaction_date": "2026-03-10",
+    "amount": 500,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 56,
+    "account_id": 6,
+    "transaction_date": "2026-03-20",
+    "amount": 300,
+    "flow_class": "contribution",
+    "name": "Funds Received",
+    "ticker": null,
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 57,
+    "account_id": 5,
+    "transaction_date": "2026-03-25",
+    "amount": 62.4,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 59,
+    "account_id": 5,
+    "transaction_date": "2026-03-25",
+    "amount": -62.4,
+    "flow_class": "buy",
+    "name": "Reinvestment",
+    "ticker": "VTI",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 58,
+    "account_id": 6,
+    "transaction_date": "2026-03-27",
+    "amount": 41.15,
+    "flow_class": "dividend",
+    "name": "Dividend",
+    "ticker": "VXUS",
+    "source": "plaid"
+  },
+  {
+    "investment_transaction_id": 60,
+    "account_id": 6,
+    "transaction_date": "2026-03-28",
+    "amount": 3.2,
+    "flow_class": "interest",
+    "name": "Interest",
+    "ticker": null,
+    "source": "plaid"
+  }
+]

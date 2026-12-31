@@ -1,0 +1,55 @@
+name: Supabase Keep Alive
+
+on:
+  schedule:
+    - cron: "0 8 */3 * *" # Every 3 days at 8:00 UTC
+  workflow_dispatch: # Allow manual trigger
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Ping Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+        run: |
+          curl -sS --fail-with-body -X PATCH \
+            "${SUPABASE_URL}/rest/v1/keep_alive?id=eq.1" \
+            -H "apikey: ${SUPABASE_KEY}" \
+            -H "Authorization: Bearer ${SUPABASE_KEY}" \
+            -H "Content-Type: application/json" \
+            -d '{"last_ping": "'"$(date -u +%Y-%m-%dT%H:%M:%SZ)"'"}' \
+            -o /dev/null -w "HTTP %{http_code}\n"
+
+      # Step 1 of sync monitoring: a failed run opens a GitHub issue (or
+      # comments on the one already open), and the next good run closes it.
+      - name: Report failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "Sync failed: ${{ github.workflow }}"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          body="The [${GITHUB_WORKFLOW} run](${RUN_URL}) failed on $(date -u +%Y-%m-%d). Open the run log for the error. ITEM_LOGIN_REQUIRED means a bank needs to be reconnected on the Connections page."
+          issue=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title Sync failed" --json number,title --jq '.[] | select(.title == env.TITLE) | .number' | head -n1)
+          if [ -n "$issue" ]; then
+            gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" --body "$body"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body "$body"
+          fi
+
+      - name: Close failure issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "Sync failed: ${{ github.workflow }}"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          issue=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title Sync failed" --json number,title --jq '.[] | select(.title == env.TITLE) | .number' | head -n1)
+          if [ -n "$issue" ]; then
+            gh issue close "$issue" --repo "$GITHUB_REPOSITORY" --comment "Fixed: [this run](${RUN_URL}) succeeded."
+          fi

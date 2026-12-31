@@ -1,0 +1,77 @@
+name: Send Notifications
+
+on:
+  # After each sync, whether it worked or failed: a failed one sends an alert.
+  # These are the syncs' `name:` lines. The daily one also covers the alerts that
+  # depend on the date, such as a subscription due tomorrow.
+  workflow_run:
+    workflows:
+      - Daily Transaction Sync
+      - Weekly Investment Transaction Sync
+      - Monthly Investment Balance Sync
+    types: [completed]
+  workflow_dispatch: # Allow manual trigger
+
+concurrency:
+  group: send-notifications
+  cancel-in-progress: false
+
+jobs:
+  send:
+    # Not after a sync that was cancelled or never ran, and only after a scheduled
+    # or manual one: a pull request could add a workflow with a sync's name
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (contains(fromJSON('["schedule", "workflow_dispatch"]'), github.event.workflow_run.event) &&
+      !contains(fromJSON('["cancelled", "skipped"]'), github.event.workflow_run.conclusion))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: npm ci --legacy-peer-deps
+
+      - name: Send notifications
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SUPABASE_USER_ID: ${{ secrets.SUPABASE_USER_ID }}
+          VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+        run: node scripts/send-notifications.mjs
+
+      # A failed run opens a GitHub issue (or comments on the one already
+      # open), and the next good run closes it.
+      - name: Report failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "Notifications failed: ${{ github.workflow }}"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          body="The [${GITHUB_WORKFLOW} run](${RUN_URL}) failed on $(date -u +%Y-%m-%d). Open the run log for the error."
+          issue=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title Notifications failed" --json number,title --jq '.[] | select(.title == env.TITLE) | .number' | head -n1)
+          if [ -n "$issue" ]; then
+            gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" --body "$body"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body "$body"
+          fi
+
+      - name: Close failure issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "Notifications failed: ${{ github.workflow }}"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          issue=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title Notifications failed" --json number,title --jq '.[] | select(.title == env.TITLE) | .number' | head -n1)
+          if [ -n "$issue" ]; then
+            gh issue close "$issue" --repo "$GITHUB_REPOSITORY" --comment "Fixed: [this run](${RUN_URL}) succeeded."
+          fi

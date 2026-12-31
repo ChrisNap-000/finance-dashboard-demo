@@ -1,0 +1,366 @@
+[
+  {
+    "account_id": 1,
+    "balance": 8500,
+    "recorded_date": "2024-12-31",
+    "notes": "Year-end opening balance",
+    "user_id": "demo"
+  },
+  {
+    "account_id": 2,
+    "balance": 22000,
+    "recorded_date": "2024-12-31",
+    "notes": "Year-end opening balance",
+    "user_id": "demo"
+  },
+  {
+    "account_id": 3,
+    "balance": 10000,
+    "recorded_date": "2024-12-31",
+    "notes": "Year-end opening balance",
+    "user_id": "demo"
+  },
+  {
+    "account_id": 4,
+    "balance": -350,
+    "recorded_date": "2024-12-31",
+    "notes": "Year-end opening balance",
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 42000,
+    "recorded_date": "2024-12-31",
+    "notes": "Year-end opening balance",
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 28000,
+    "recorded_date": "2024-12-31",
+    "notes": "Year-end opening balance",
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 45000,
+    "recorded_date": "2024-12-31",
+    "notes": "Year-end opening balance",
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 43200,
+    "recorded_date": "2025-01-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 44100,
+    "recorded_date": "2025-02-28",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 46000,
+    "recorded_date": "2025-03-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 45200,
+    "recorded_date": "2025-04-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 46800,
+    "recorded_date": "2025-05-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 47500,
+    "recorded_date": "2025-06-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 48900,
+    "recorded_date": "2025-07-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 47300,
+    "recorded_date": "2025-08-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 49100,
+    "recorded_date": "2025-09-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 50200,
+    "recorded_date": "2025-10-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 50800,
+    "recorded_date": "2025-11-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 52000,
+    "recorded_date": "2025-12-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 51100,
+    "recorded_date": "2026-01-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 49000,
+    "recorded_date": "2026-02-28",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 5,
+    "balance": 49500,
+    "recorded_date": "2026-03-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 28800,
+    "recorded_date": "2025-01-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 29500,
+    "recorded_date": "2025-02-28",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 31000,
+    "recorded_date": "2025-03-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 30400,
+    "recorded_date": "2025-04-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 31200,
+    "recorded_date": "2025-05-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 31600,
+    "recorded_date": "2025-06-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 32500,
+    "recorded_date": "2025-07-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 31400,
+    "recorded_date": "2025-08-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 32500,
+    "recorded_date": "2025-09-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 33100,
+    "recorded_date": "2025-10-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 33400,
+    "recorded_date": "2025-11-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 34400,
+    "recorded_date": "2025-12-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 33800,
+    "recorded_date": "2026-01-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 32200,
+    "recorded_date": "2026-02-28",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 6,
+    "balance": 32500,
+    "recorded_date": "2026-03-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 46600,
+    "recorded_date": "2025-01-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 48000,
+    "recorded_date": "2025-02-28",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 50800,
+    "recorded_date": "2025-03-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 49600,
+    "recorded_date": "2025-04-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 51400,
+    "recorded_date": "2025-05-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 52600,
+    "recorded_date": "2025-06-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 54800,
+    "recorded_date": "2025-07-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 53000,
+    "recorded_date": "2025-08-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 55200,
+    "recorded_date": "2025-09-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 56600,
+    "recorded_date": "2025-10-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 57200,
+    "recorded_date": "2025-11-30",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 59000,
+    "recorded_date": "2025-12-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 58000,
+    "recorded_date": "2026-01-31",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 55600,
+    "recorded_date": "2026-02-28",
+    "notes": null,
+    "user_id": "demo"
+  },
+  {
+    "account_id": 7,
+    "balance": 57000,
+    "recorded_date": "2026-03-31",
+    "notes": null,
+    "user_id": "demo"
+  }
+]

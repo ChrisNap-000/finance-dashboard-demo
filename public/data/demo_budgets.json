@@ -1,0 +1,10 @@
+[
+  { "budget_id": 1, "category": "RENT_AND_UTILITIES", "budget_amount": 2250, "effective_month": "2025-01-01", "notes": "Lease" },
+  { "budget_id": 2, "category": "Transportation", "budget_amount": 700, "effective_month": "2025-01-01", "notes": null },
+  { "budget_id": 3, "category": "Miscellaneous", "budget_amount": 500, "effective_month": "2025-01-01", "notes": null },
+  { "budget_id": 4, "category": "Miscellaneous", "budget_amount": 600, "effective_month": "2025-07-01", "notes": "More household shopping" },
+  { "budget_id": 5, "category": "Eating Out/Drinks", "budget_amount": 300, "effective_month": "2025-01-01", "notes": null },
+  { "budget_id": 6, "category": "Entertainment", "budget_amount": 150, "effective_month": "2025-01-01", "notes": null },
+  { "budget_id": 7, "category": "Health/Medical", "budget_amount": 50, "effective_month": "2025-01-01", "notes": "Gym" },
+  { "budget_id": 8, "category": "GROCERIES", "budget_amount": 250, "effective_month": "2025-01-01", "notes": null }
+]
