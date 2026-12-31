@@ -2,21 +2,21 @@
 
 A Next.js and Supabase app that syncs bank and investment accounts through Plaid, then turns them into cash flow, budget, net worth and investment return reports. It also has a chat that answers questions by querying the database.
 
-A hosted demo that runs only on sample data is coming soon. Until then, you can [run the demo locally](#run-the-demo-locally).
+**[Open the live demo](https://finance-dashboard-demo-amber.vercel.app/dashboard)**. It runs only on sample data, so no account or sign-in is needed. You can also [run it locally](#run-the-demo-locally).
 
 ## What this repo is
 
 This is a public, read-only snapshot of a private project. It exists so people can read the code and see how the app is built.
 
-It is not the repo the live app runs from, so it can be behind the live version.
+The live demo runs from this repo. The version I use with my real accounts runs from the private one, so this copy can be behind it.
 
-## Why the live code isn't here
+## Why the working repo is private
 
 The working repo is private because of what surrounds the code:
 
 - **Automation logs:** scheduled jobs sync real accounts, and logs on a public GitHub repo are public too.
 - **Issues and pull requests:** the app's feedback form opens issues there, and the discussions refer to real data.
-- **Deployment:** the live app deploys from that repo. Keeping the two apart means nothing done here can affect it.
+- **Deployment:** the app I use with real accounts deploys from that repo. Keeping the two apart means nothing done here can affect it.
 
 This copy started from a single new commit, so it has none of the private repo's history. Employer names, banks and similar details were replaced with made-up ones, such as "Acme Payroll" and "Northfield". All data in `public/data/` is sample data. There are no keys or credentials in this repo.
 
